@@ -1,8 +1,23 @@
-# Encre: Generative Art with Processing.py
+# Encre: Generative Art with Processing.py and py5
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18160393.svg)](https://doi.org/10.5281/zenodo.18160393)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--3268--5657-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-3268-5657)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-_Encre_ (French for "ink") is a 17-lesson intermediate/advanced course in creative coding and generative art using Processing.py (Python mode). This course builds upon the color analysis foundations from the [renoir](https://github.com/MichailSemoglou/renoir) course, transforming analytical skills into generative visual outputs.
+Encre (French for "ink") is a 17-lesson intermediate to advanced course
+in creative coding and generative art using Processing.py and py5. The
+course builds on the colour analysis foundations of the
+[renoir](https://github.com/MichailSemoglou/renoir) package, carrying
+analytical results into generative visual outputs.
+
+## How to cite
+
+If you use Encre in teaching, research, or published creative work,
+please cite the software using the DOI
+[10.5281/zenodo.18160393](https://doi.org/10.5281/zenodo.18160393).
+BibTeX, APA, and plain text formats are provided in
+[CITATION.md](CITATION.md), and machine-readable metadata is in
+[CITATION.cff](CITATION.cff).
 
 ## Prerequisites
 
