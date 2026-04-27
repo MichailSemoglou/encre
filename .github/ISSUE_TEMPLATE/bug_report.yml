@@ -1,0 +1,95 @@
+name: Bug report
+description: Report an error in lesson code, incorrect output, or a broken import.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a bug. Please fill in all sections below.
+        Search existing issues before opening a new one.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear description of what went wrong.
+      placeholder: "When I run lesson 07 with py5, the flow field does not render."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps that reliably reproduce the issue.
+      placeholder: |
+        1. python lessons/07_flow_fields/flow_fields_py5.py
+        2. Press 'r' to reset
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What actually happened. Include the full error message or traceback.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: track
+    attributes:
+      label: Lesson track
+      options:
+        - py5 (_py5.py)
+        - Processing Python Mode (.pyde)
+        - Advanced workshop
+        - utils / renoir integration
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: lesson
+    attributes:
+      label: Lesson or file
+      placeholder: "Lesson 07 / flow_fields_py5.py"
+    validations:
+      required: true
+
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.11.9"
+    validations:
+      required: true
+
+  - type: input
+    id: py5version
+    attributes:
+      label: py5 version (if applicable)
+      placeholder: "0.10.2"
+
+  - type: input
+    id: processing
+    attributes:
+      label: Processing version (if applicable)
+      placeholder: "4.3"
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "macOS 15.3 / Windows 11 / Ubuntu 22.04"
+    validations:
+      required: true

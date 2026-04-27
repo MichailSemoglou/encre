@@ -1,0 +1,56 @@
+name: Lesson feedback
+description: Suggest a pedagogical improvement, report unclear instructions, or flag a learning objective issue.
+labels: ["lesson feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your feedback. Encre is an actively maintained teaching
+        resource and instructor or student observations are welcome.
+
+  - type: input
+    id: lesson
+    attributes:
+      label: Lesson or workshop day
+      placeholder: "Lesson 09 / Advanced Workshop Day 3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type of feedback
+      options:
+        - Unclear instructions or comments
+        - Incorrect or outdated technical content
+        - Learning objective not met
+        - Missing or incorrect reference
+        - Suggestion for new exercise or extension
+        - Accessibility concern
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the issue or suggestion in full. Quote the specific
+        line, paragraph, or docstring if applicable.
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change (optional)
+      description: If you have a specific revised text or code snippet, provide
+        it here. A suggestion is helpful but not required.
+
+  - type: input
+    id: context
+    attributes:
+      label: Teaching context (optional)
+      description: Are you an instructor or a self-directed learner? At what level
+        did you encounter this?
+      placeholder: "Undergraduate studio course / self-directed learner"
