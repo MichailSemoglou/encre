@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Encre: Generative Art with Processing.py"
+title: "Encre: Generative Art with Processing.py and py5"
 message: "If you use this software, please cite it as below."
 type: software
 authors:
@@ -11,18 +11,19 @@ authors:
 repository-code: "https://github.com/MichailSemoglou/encre"
 url: "https://github.com/MichailSemoglou/encre"
 abstract: >-
-  Encre (French for "ink") is a 17-lesson intermediate/advanced course 
-  in creative coding and generative art using Processing.py (Python mode). 
-  This course builds upon the color analysis foundations from the renoir 
-  course, transforming analytical skills into generative visual outputs. 
-  Students learn to create interactive visualizations, particle systems, 
-  flow fields, and artwork inspired by art historical movements. The 
-  curriculum includes an advanced workshop covering computer vision, 
-  machine learning art, and physics simulations.
+  Encre (French for "ink") is a 17-lesson intermediate to advanced course
+  in creative coding and generative art using Processing.py and py5. The
+  course builds on the colour analysis foundations of the renoir package,
+  carrying analytical results into generative visual outputs. Students
+  develop interactive visualisations, particle systems, flow fields, and
+  compositions informed by art-historical movements. A six-day advanced
+  workshop covers computer vision, machine-learning art, text and gesture
+  recognition, installation work, and physics simulation.
 keywords:
   - creative coding
   - generative art
   - Processing
+  - py5
   - Python
   - computational art
   - art education
@@ -31,5 +32,23 @@ keywords:
   - flow fields
   - computer vision
 license: MIT
-version: "1.0.0"
-date-released: "2025-01-06"
+version: "1.1.0"
+date-released: "2026-04-24"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.18160393
+    description: "Zenodo DOI for the Encre course"
+doi: 10.5281/zenodo.18160393
+preferred-citation:
+  type: software
+  title: "Encre: Generative Art with Processing.py and py5"
+  authors:
+    - family-names: "Semoglou"
+      given-names: "Michail"
+      email: "m.semoglou@tongji.edu.cn"
+      affiliation: "College of Design and Innovation, Tongji University"
+      orcid: "https://orcid.org/0009-0003-3268-5657"
+  version: "1.1.0"
+  date-released: "2026-04-24"
+  doi: 10.5281/zenodo.18160393
+  url: "https://github.com/MichailSemoglou/encre"

@@ -1,6 +1,7 @@
 {
-  "title": "Encre: Generative Art with Processing.py",
-  "description": "Encre (French for 'ink') is a 17-lesson intermediate/advanced course in creative coding and generative art using Processing.py (Python mode). This course builds upon the color analysis foundations from the renoir course, transforming analytical skills into generative visual outputs. Students learn to create interactive visualizations, particle systems, flow fields, and artwork inspired by art historical movements. The curriculum includes an advanced 6-day workshop covering computer vision, machine learning art, text and gesture recognition, physics simulations, and installation art.",
+  "title": "Encre: Generative Art with Processing.py and py5",
+  "version": "1.1.0",
+  "description": "Encre (French for 'ink') is a 17-lesson intermediate to advanced course in creative coding and generative art using Processing.py and py5. The course builds on the colour analysis foundations of the renoir package, carrying analytical results into generative visual outputs. Students develop interactive visualisations, particle systems, flow fields, and compositions informed by art-historical movements. A six-day advanced workshop covers computer vision, machine-learning art, text and gesture recognition, installation work, and physics simulation.",
   "creators": [
     {
       "name": "Semoglou, Michail",
@@ -12,6 +13,7 @@
     "creative coding",
     "generative art",
     "Processing",
+    "py5",
     "Python",
     "computational art",
     "art education",
@@ -27,8 +29,14 @@
   "access_right": "open",
   "related_identifiers": [
     {
+      "identifier": "10.5281/zenodo.19675349",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
       "identifier": "https://github.com/MichailSemoglou/renoir",
-      "relation": "isPartOf",
+      "relation": "isSupplementTo",
       "resource_type": "software",
       "scheme": "url"
     }
@@ -38,5 +46,5 @@
       "identifier": "creative-coding"
     }
   ],
-  "notes": "This course is designed as a companion to the 'renoir' color analysis course. Students should complete renoir or have equivalent knowledge before starting encre."
+  "notes": "This course is designed as a companion to the renoir colour analysis package. Students should complete the renoir materials or have equivalent knowledge before starting Encre."
 }
